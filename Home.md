@@ -2,6 +2,8 @@
 ***
 ![200214-225911](https://user-images.githubusercontent.com/19830611/74546646-3a487980-4f8e-11ea-9b3c-351dcc4d61b0.jpg)
 
+動作の動画はYouTube [極小ドットマトリクスLED(7x5)搭載ArudinoUno互換機　NEODUINO](https://youtu.be/A1AW_37IyJ4)で。
+
 ## 1. 外形情報
 　11.5mm x 24.0mm
 
