@@ -1,4 +1,4 @@
-# NEODUINO Wiki
+# 極小ドットマトリクスLED(7x5)搭載 ArudinoUno互換機 NEODUINO Wiki
 ***
 ![200214-225911](https://user-images.githubusercontent.com/19830611/74546646-3a487980-4f8e-11ea-9b3c-351dcc4d61b0.jpg)
 
