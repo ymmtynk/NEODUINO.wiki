@@ -13,3 +13,6 @@
 　ツール＞シリアルポート　：　COMxx　（xxは１でインストールしたドライバが認識して設定されたCH340のCOMポート番号）  
 　に設定。  
 　あとは、通常のArduinoUnoと同じように使用可能。   
+
+## 3,　表示画像のカスタマイズ
+　[Code](https://github.com/ymmtynk/NEODUINO)からサンプルをダウンロードしてREADMEを参考にしてください。
