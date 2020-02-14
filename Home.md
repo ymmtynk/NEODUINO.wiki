@@ -1,7 +1,6 @@
 # NEODUINO Wiki
 ***
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/A1AW_37IyJ4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+![200214-225911](https://user-images.githubusercontent.com/19830611/74546646-3a487980-4f8e-11ea-9b3c-351dcc4d61b0.jpg)
 
 ## 1. 外形情報
 　11.5mm x 24.0mm
@@ -14,5 +13,11 @@
 　に設定。  
 　あとは、通常のArduinoUnoと同じように使用可能。   
 
-## 3,　表示画像のカスタマイズ
+## 3.　表示画像のカスタマイズ
 　[Code](https://github.com/ymmtynk/NEODUINO)からサンプルをダウンロードしてREADMEを参考にしてください。
+
+## 4.　電源
+　USB電源供給と、裏面接点を用いた外部電源供給が可能。
+　外部電源供給の場合、1/8V～5.5Vを供給すると内部で５Vに昇圧/降圧して回路に供給します。
+　電源切替はスイッチで行います。
+
